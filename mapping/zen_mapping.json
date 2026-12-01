@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "note": "zen 宿主混淆表。单一数据源：构建时打进 assets/zen_mapping.json 作出厂默认，同时被远端分发读取。换宿主版本只改本文件右边那几个值，不用改代码。",
+  "note": "zen 宿主混淆表。单一数据源：构建时经 assets.srcDir(rootDir/mapping) 打进 assets/zen_mapping.json 作出厂默认，同时镜像到公开仓 Xposed-Modules-Repo/io.github.k7767c.zen 的 mapping/zen_mapping.json 作运行时热更出口（私有主库无法被 raw/CDN 读取）。换宿主版本只改本文件右边那几个值，不必改代码、不必发新模块。",
   "targets": {
     "*": {
       "classes": {
