@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "note": "zen 宿主混淆表。单一数据源：构建时打进 assets/zen_mapping.json 作出厂默认，同时被远端分发读取。换宿主版本只改本文件右边那几个值，不用改代码。",
+  "targets": {
+    "*": {
+      "classes": {
+        "phoenix.speed.source": "com.dragon.read.component.shortvideo.api.controller.PlaybackSpeedChangeSource"
+      }
+    },
+    "com.phoenix.read": {
+      "versions": ["*"],
+      "classes": {
+        "phoenix.player.base": "bw4.v",
+        "phoenix.player.event": "bw4.e0",
+        "phoenix.player.gesture": "qu4.k",
+        "phoenix.speed.controller": "com.dragon.read.component.shortvideo.impl.v2.view.adapter.a",
+        "phoenix.speed.player": "sc5.y"
+      },
+      "methods": {
+        "phoenix.player.setter": "r2",
+        "phoenix.player.percent": "R2",
+        "phoenix.player.lock": "q2",
+        "phoenix.speed.get": "getCurrentPlaySpeed",
+        "phoenix.speed.set": "setPlaySpeed"
+      },
+      "fields": {
+        "phoenix.player.gesture.field": "j3",
+        "phoenix.player.event.controller": "b"
+      }
+    },
+    "com.kylin.read": {
+      "versions": ["*"],
+      "classes": {}
+    },
+    "com.ss.android.ugc.aweme": {
+      "versions": ["*"],
+      "classes": {}
+    },
+    "com.xingin.xhs": {
+      "versions": ["*"],
+      "classes": {}
+    },
+    "com.picacg.picacomic": {
+      "versions": ["*"],
+      "classes": {}
+    }
+  }
+}
