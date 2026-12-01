@@ -4,24 +4,26 @@
   "targets": {
     "*": {
       "classes": {
+        "phoenix.speed.controller": "com.dragon.read.component.shortvideo.impl.v2.view.adapter.a",
+        "phoenix.speed.player": "sc5.y",
         "phoenix.speed.source": "com.dragon.read.component.shortvideo.api.controller.PlaybackSpeedChangeSource"
+      },
+      "methods": {
+        "phoenix.speed.get": "getCurrentPlaySpeed",
+        "phoenix.speed.set": "setPlaySpeed"
       }
     },
     "com.phoenix.read": {
-      "versions": ["*"],
+      "versions": [73132],
       "classes": {
         "phoenix.player.base": "bw4.v",
         "phoenix.player.event": "bw4.e0",
-        "phoenix.player.gesture": "qu4.k",
-        "phoenix.speed.controller": "com.dragon.read.component.shortvideo.impl.v2.view.adapter.a",
-        "phoenix.speed.player": "sc5.y"
+        "phoenix.player.gesture": "qu4.k"
       },
       "methods": {
         "phoenix.player.setter": "r2",
         "phoenix.player.percent": "R2",
-        "phoenix.player.lock": "q2",
-        "phoenix.speed.get": "getCurrentPlaySpeed",
-        "phoenix.speed.set": "setPlaySpeed"
+        "phoenix.player.lock": "q2"
       },
       "fields": {
         "phoenix.player.gesture.field": "j3",
