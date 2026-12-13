@@ -1,6 +1,6 @@
 # Zen
 
-面向 **红果免费短剧 / 红果免费漫剧 / 番茄免费小说 / PicACG / 抖音 / 小红书 / 大师兄影视** 的 LSPosed 模块（libxposed API 102）。
+面向 **红果免费短剧 / 番茄免费小说 / PicACG / 抖音 / 小红书 / 大师兄影视** 的 LSPosed 模块（libxposed API 102）。
 
 当前版本 **3.3.2（versionCode 903）**。
 
